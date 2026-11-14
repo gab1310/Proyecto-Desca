@@ -1,5 +1,5 @@
 import Contenedor from '../components/ui/Contenedor';
-import Boton from '../components/UI/Boton';
+import Boton from '../components/ui/Boton';
 import useTituloPagina from '../hooks/useTituloPagina';
 import styles from './Paginas.module.css';
 

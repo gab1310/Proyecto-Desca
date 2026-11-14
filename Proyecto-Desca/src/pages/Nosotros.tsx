@@ -1,5 +1,5 @@
-import EncabezadoPagina from '../components/UI/EncabezadoPagina';
-import Contenedor from '../components/UI/Contenedor';
+import EncabezadoPagina from '../components/ui/EncabezadoPagina';
+import Contenedor from '../components/ui/Contenedor';
 import TituloSeccion from '../components/ui/TituloSeccion';
 import BarraCifras from '../components/sections/BarraCifras';
 import LlamadoContacto from '../components/sections/LlamadoContacto';

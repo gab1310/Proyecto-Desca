@@ -1,4 +1,4 @@
-import EncabezadoPagina from '../components/UI/EncabezadoPagina';
+import EncabezadoPagina from '../components/ui/EncabezadoPagina';
 import Contenedor from '../components/ui/Contenedor';
 import TarjetaServicio from '../components/ui/TarjetaServicio';
 import LlamadoContacto from '../components/sections/LlamadoContacto';

@@ -1,6 +1,6 @@
-import Contenedor from '../UI/Contenedor';
-import Boton from '../UI/Boton';
-import MotivoTrayectoria from '../UI/MotivoTrayectoria';
+import Contenedor from '../ui/Contenedor';
+import Boton from '../ui/Boton';
+import MotivoTrayectoria from '../ui/MotivoTrayectoria';
 import { empresa } from '../../data/empresa';
 import styles from './Hero.module.css';
 

@@ -1,5 +1,5 @@
 import { useState, type ChangeEvent, type FormEvent, type InputHTMLAttributes } from 'react';
-import Boton from '../UI/Boton';
+import Boton from '../ui/Boton';
 import { servicios } from '../../data/servicios';
 import styles from './FormularioContacto.module.css';
 

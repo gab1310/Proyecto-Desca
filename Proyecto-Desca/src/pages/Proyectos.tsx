@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import EncabezadoPagina from '../components/UI/EncabezadoPagina';
+import EncabezadoPagina from '../components/ui/EncabezadoPagina';
 import Contenedor from '../components/ui/Contenedor';
 import TarjetaProyecto from '../components/ui/TarjetaProyecto';
 import FranjaClientes from '../components/sections/FranjaClientes';

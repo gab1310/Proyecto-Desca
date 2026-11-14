@@ -1,8 +1,8 @@
 import Contenedor from '../UI/Contenedor';
-import TituloSeccion from '../UI/TituloSeccion';
-import Icono from '../UI/Icono';
+import TituloSeccion from '../ui/TituloSeccion';
+import Icono from '../ui/Icono';
 import Boton from '../UI/Boton';
-import type { NombreIcono } from '../UI/Icono';
+import type { NombreIcono } from '../ui/Icono';
 import styles from './BandaSeguridad.module.css';
 
 const pilares: { icono: NombreIcono; titulo: string; texto: string }[] = [
