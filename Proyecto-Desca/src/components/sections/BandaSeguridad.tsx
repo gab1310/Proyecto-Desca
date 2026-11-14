@@ -1,7 +1,7 @@
-import Contenedor from '../UI/Contenedor';
+import Contenedor from '../ui/Contenedor';
 import TituloSeccion from '../ui/TituloSeccion';
 import Icono from '../ui/Icono';
-import Boton from '../UI/Boton';
+import Boton from '../ui/Boton';
 import type { NombreIcono } from '../ui/Icono';
 import styles from './BandaSeguridad.module.css';
 
