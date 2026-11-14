@@ -1,0 +1,30 @@
+.formulario { display: flex; flex-direction: column; gap: 1.25rem; }
+.fila { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+
+.campo { display: flex; flex-direction: column; gap: 0.35rem; }
+.campo label { font-size: var(--texto-sm); font-weight: 600; color: var(--verde-900); }
+.campo input, .campo select, .campo textarea {
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--gris-200);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  color: var(--gris-800);
+  transition: border-color var(--transicion), box-shadow var(--transicion);
+}
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+  outline: none;
+  border-color: var(--verde-700);
+  box-shadow: 0 0 0 3px var(--verde-100);
+}
+.campo [aria-invalid='true'] { border-color: #b3261e; }
+.campo textarea { resize: vertical; }
+
+.error { font-size: var(--texto-xs); color: #b3261e; }
+
+.formulario > button { align-self: flex-start; }
+
+.exito { padding: 2.5rem; background: var(--verde-50); border-left: 4px solid var(--verde-700); border-radius: var(--radio); }
+.exito h3 { margin-bottom: 0.5rem; }
+.exito p { margin-bottom: 1.5rem; }
+
+@media (max-width: 600px) { .fila { grid-template-columns: 1fr; } }

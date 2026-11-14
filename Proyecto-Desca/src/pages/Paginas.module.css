@@ -1,0 +1,50 @@
+/* Estilos compartidos por las páginas internas */
+
+.dosColumnas { display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; align-items: start; }
+.prosa p + p { margin-top: 1rem; }
+.prosa h3 { margin: 2rem 0 0.75rem; font-size: 1.25rem; }
+
+.grillaValores { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+.valor { padding: 1.75rem; background: var(--blanco); border: 1px solid var(--gris-200); border-left: 4px solid var(--verde-700); border-radius: var(--radio); }
+.valor h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+.valor p { font-size: var(--texto-sm); color: var(--gris-600); }
+
+.recuadro { padding: 2rem; background: var(--verde-50); border: 1px solid var(--verde-200); border-radius: var(--radio); }
+.recuadro h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.recuadro + .recuadro { margin-top: 1.5rem; }
+
+.lista li { position: relative; padding-left: 1.6rem; margin-bottom: 0.65rem; }
+.lista li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 10px; height: 2px; background: var(--ocre-500); }
+
+.grillaTarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.75rem; }
+
+/* Filtros de proyectos */
+.filtros { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2.5rem; }
+.filtro {
+  padding: 0.55rem 1.1rem;
+  font-size: var(--texto-sm);
+  font-weight: 600;
+  color: var(--verde-700);
+  background: var(--blanco);
+  border: 1px solid var(--verde-200);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background var(--transicion), color var(--transicion);
+}
+.filtro:hover { background: var(--verde-100); }
+.filtroActivo, .filtroActivo:hover { background: var(--verde-700); color: var(--blanco); border-color: var(--verde-700); }
+.vacio { color: var(--gris-600); }
+
+/* Contacto */
+.datosContacto li { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+.datosContacto .icono { display: grid; place-items: center; flex-shrink: 0; width: 46px; height: 46px; border-radius: 50%; background: var(--verde-100); color: var(--verde-700); }
+.datosContacto strong { display: block; font-size: var(--texto-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--gris-400); }
+.mapa { margin-top: 1rem; aspect-ratio: 4 / 3; width: 100%; border: 0; border-radius: var(--radio); background: var(--gris-100); }
+
+/* 404 */
+.noEncontrada { text-align: center; padding: 6rem 0; }
+.noEncontrada .codigo { font-family: var(--fuente-titulos); font-weight: 900; font-size: 6rem; line-height: 1; color: var(--verde-200); }
+.noEncontrada h1 { margin: 1rem 0; }
+.noEncontrada p { margin-bottom: 2rem; color: var(--gris-600); }
+
+@media (max-width: 900px) { .dosColumnas { grid-template-columns: 1fr; gap: 2.5rem; } }

@@ -1,0 +1,38 @@
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background: var(--blanco);
+  border: 1px solid var(--gris-200);
+  border-top: 3px solid var(--verde-700);
+  border-radius: var(--radio);
+  transition: box-shadow var(--transicion), transform var(--transicion);
+}
+.tarjeta:hover { box-shadow: var(--sombra-hover); transform: translateY(-3px); }
+
+.icono {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 1.25rem;
+  color: var(--verde-700);
+  background: var(--verde-100);
+  border-radius: 50%;
+}
+
+.titulo { font-size: 1.15rem; margin-bottom: 0.6rem; }
+.resumen { flex: 1; color: var(--gris-600); font-size: var(--texto-sm); }
+
+.enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.5rem;
+  font-weight: 700;
+  font-size: var(--texto-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.enlace:hover svg { transform: translateX(3px); }
+.enlace svg { transition: transform var(--transicion); }

@@ -1,0 +1,13 @@
+.grilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem; }
+
+.pilar {
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radio);
+  background: rgba(255, 255, 255, 0.03);
+}
+.pilar h3 { margin: 1rem 0 0.5rem; font-size: 1.15rem; }
+.pilar p { font-size: var(--texto-sm); color: var(--verde-200); }
+.icono { color: var(--ocre-500); }
+
+@media (max-width: 860px) { .grilla { grid-template-columns: 1fr; } }

@@ -1,0 +1,60 @@
+.pie {
+  position: relative;
+  overflow: hidden;
+  padding-top: 4.5rem;
+  background: var(--verde-900);
+  color: var(--verde-200);
+  border-top: 4px solid var(--verde-700);
+}
+
+.motivo {
+  position: absolute;
+  left: -120px;
+  bottom: -160px;
+  width: 460px;
+  color: rgba(255, 255, 255, 0.05);
+  pointer-events: none;
+}
+
+.columnas {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1.1fr 1.2fr;
+  gap: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.marca { font-family: var(--fuente-titulos); font-weight: 900; font-size: 1.8rem; letter-spacing: 0.14em; color: var(--blanco); }
+.subMarca { font-size: var(--texto-xs); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem; }
+.texto { font-size: var(--texto-sm); max-width: 320px; }
+
+.tituloCol {
+  font-family: var(--fuente-texto);
+  font-size: var(--texto-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blanco);
+  margin-bottom: 1.1rem;
+}
+
+.lista li { margin-bottom: 0.55rem; font-size: var(--texto-sm); }
+.lista a { color: var(--verde-200); }
+.lista a:hover { color: var(--blanco); }
+
+.contacto li { display: flex; gap: 0.6rem; margin-bottom: 0.8rem; font-size: var(--texto-sm); }
+.contacto svg { flex-shrink: 0; margin-top: 3px; color: var(--ocre-500); }
+
+.legal {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1.4rem 0;
+  font-size: var(--texto-xs);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 960px) { .columnas { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .columnas { grid-template-columns: 1fr; } }

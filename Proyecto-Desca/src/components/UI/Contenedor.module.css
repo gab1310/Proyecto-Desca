@@ -1,0 +1,7 @@
+.contenedor {
+  width: 100%;
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.angosto { max-width: 820px; }

@@ -1,0 +1,26 @@
+.banda {
+  position: relative;
+  overflow: hidden;
+  padding: 4.5rem 0 4rem;
+  background: linear-gradient(120deg, var(--verde-900) 0%, var(--verde-700) 100%);
+  color: var(--verde-100);
+  border-bottom: 4px solid var(--ocre-500);
+}
+
+.motivo {
+  position: absolute;
+  right: -60px;
+  top: -80px;
+  width: 380px;
+  color: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+
+.migas ol { display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: var(--texto-xs); letter-spacing: 0.05em; text-transform: uppercase; }
+.migas li + li::before { content: '/'; margin-right: 0.5rem; color: var(--verde-200); opacity: 0.6; }
+.migas a { color: var(--verde-200); }
+.migas a:hover { color: var(--blanco); }
+.migas span { color: var(--blanco); }
+
+.titulo { margin-top: 1rem; font-size: var(--titulo-lg); color: var(--blanco); }
+.subtitulo { margin-top: 0.75rem; max-width: 640px; font-size: var(--texto-lg); color: var(--verde-100); }

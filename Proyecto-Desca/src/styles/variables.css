@@ -1,0 +1,50 @@
+/* ============================================================
+   SISTEMA DE DISEÑO DESCA
+   Derivado del logo: verde bosque sobre blanco, serif robusta
+   (tipo Clarendon) y el círculo con la trayectoria en ángulo.
+   ============================================================ */
+:root {
+  /* --- Verdes institucionales (base: verde del logo #13562D) --- */
+  --verde-900: #0a2e18;   /* fondos oscuros, pie de página */
+  --verde-800: #0e4022;
+  --verde-700: #13562d;   /* COLOR PRINCIPAL DEL LOGO */
+  --verde-600: #1b6e3b;   /* hover de botones */
+  --verde-500: #2a8a4d;
+  --verde-200: #cfe3d6;
+  --verde-100: #e8f1eb;   /* fondos suaves de sección */
+  --verde-50:  #f4f8f5;
+
+  /* --- Acento (uso puntual: cifras, líneas de detalle) --- */
+  --ocre-500: #b8892b;    /* evoca el crudo / arena, tradicional petrolero */
+  --ocre-100: #f5ecd9;
+
+  /* --- Neutros --- */
+  --negro:    #16201a;
+  --gris-800: #2f3a33;
+  --gris-600: #5a665e;
+  --gris-400: #9aa59e;
+  --gris-200: #dde3df;
+  --gris-100: #eef1ef;
+  --blanco:   #ffffff;
+
+  /* --- Tipografía --- */
+  --fuente-titulos: 'Merriweather', Georgia, 'Times New Roman', serif;
+  --fuente-texto: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+
+  --texto-xs: 0.8125rem;
+  --texto-sm: 0.9375rem;
+  --texto-md: 1.0625rem;
+  --texto-lg: 1.25rem;
+  --titulo-sm: 1.5rem;
+  --titulo-md: clamp(1.75rem, 3vw, 2.25rem);
+  --titulo-lg: clamp(2.25rem, 4.5vw, 3.25rem);
+
+  /* --- Espaciado y estructura --- */
+  --ancho-max: 1200px;
+  --espacio-seccion: clamp(4rem, 8vw, 6.5rem);
+  --radio: 4px;            /* esquinas sobrias, estilo corporativo tradicional */
+  --sombra: 0 2px 12px rgba(10, 46, 24, 0.08);
+  --sombra-hover: 0 8px 28px rgba(10, 46, 24, 0.14);
+  --transicion: 200ms ease;
+  --alto-header: 84px;
+}

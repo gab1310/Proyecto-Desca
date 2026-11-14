@@ -1,0 +1,12 @@
+.barra { background: var(--verde-900); color: var(--verde-200); font-size: var(--texto-xs); }
+.fila { display: flex; justify-content: space-between; align-items: center; min-height: 40px; gap: 1rem; }
+.datos { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.datos li { display: inline-flex; align-items: center; gap: 0.4rem; }
+.datos a { color: var(--verde-200); }
+.datos a:hover { color: var(--blanco); }
+.rif { letter-spacing: 0.06em; }
+
+@media (max-width: 760px) {
+  .ocultarMovil, .rif { display: none; }
+  .datos { gap: 1rem; }
+}

@@ -1,0 +1,6 @@
+.franja { padding: 2.5rem 0; border-top: 1px solid var(--gris-200); border-bottom: 1px solid var(--gris-200); background: var(--blanco); }
+.fila { display: flex; align-items: center; gap: 2.5rem; flex-wrap: wrap; }
+.titulo { font-size: var(--texto-xs); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gris-400); }
+.lista { display: flex; flex: 1; justify-content: space-around; flex-wrap: wrap; gap: 1.5rem 2.5rem; }
+.lista li { font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.15rem; color: var(--gris-400); transition: color var(--transicion); }
+.lista li:hover { color: var(--verde-700); }

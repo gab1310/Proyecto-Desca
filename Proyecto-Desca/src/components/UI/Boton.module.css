@@ -1,0 +1,25 @@
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  font-weight: 600;
+  font-size: var(--texto-sm);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+  border-radius: var(--radio);
+  cursor: pointer;
+  transition: background var(--transicion), color var(--transicion), border-color var(--transicion);
+}
+
+.primario { background: var(--verde-700); color: var(--blanco); }
+.primario:hover { background: var(--verde-600); color: var(--blanco); }
+
+.secundario { background: transparent; color: var(--verde-700); border-color: var(--verde-700); }
+.secundario:hover { background: var(--verde-700); color: var(--blanco); }
+
+.claro { background: transparent; color: var(--blanco); border-color: rgba(255, 255, 255, 0.7); }
+.claro:hover { background: var(--blanco); color: var(--verde-800); }
+
+.boton:disabled { opacity: 0.6; cursor: not-allowed; }
