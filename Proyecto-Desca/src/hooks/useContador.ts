@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type RefObject } from 'react';
 export default function useContador<T extends HTMLElement = HTMLDivElement>(
   valorFinal: number,
   duracion = 1600
-): [RefObject<T>, number] {
+): [RefObject<T | null>, number] {
   const [valor, setValor] = useState(0);
   const ref = useRef<T>(null);
   const iniciado = useRef(false);
