@@ -7,7 +7,7 @@ import Proyectos from './pages/Proyectos'
 import SeguridadSHA from './pages/SeguridadSHA'
 import Contacto from './pages/Contacto'
 import NoEncontrada from './pages/NoEncontrada'
-import Layout from './components/Layout/Layout'
+import Layout from './components/layout/Layout'
 import  {Routes, Route}  from 'react-router-dom'
 import './styles/global.css'
 function App() {
