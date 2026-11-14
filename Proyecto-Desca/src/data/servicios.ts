@@ -73,20 +73,6 @@ export const servicios: Servicio[] = [
       'Análisis anticolisión',
     ],
   },
-  {
-    slug: 'alquiler-herramientas',
-    titulo: 'Alquiler de herramientas de fondo',
-    icono: 'herramienta',
-    resumen: 'Motores de fondo, martillos, estabilizadores y herramientas de pesca con mantenimiento propio.',
-    descripcion:
-      'Contamos con taller propio para la inspección y mantenimiento de herramientas, garantizando disponibilidad y confiabilidad de los equipos en campo.',
-    alcance: [
-      'Motores de fondo de varios diámetros',
-      'Estabilizadores y portamechas no magnéticos',
-      'Martillos de perforación',
-      'Inspección y mantenimiento en taller propio',
-    ],
-  },
 ];
 
 export const buscarServicio = (slug: string | undefined): Servicio | undefined =>
