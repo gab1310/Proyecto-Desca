@@ -12,13 +12,13 @@ export const empresa: Empresa = {
     'Empresa venezolana especializada en perforación direccional y desvíos controlados de pozos, al servicio de PDVSA, sus empresas mixtas y operadoras del sector.',
   contacto: {
     telefono: '+58 261-000-0000', // EJEMPLO
-    telefonoCampo: '+58 414-000-0000', // EJEMPLO (guardia operacional)
+    telefonoCampo: '+58 414-070-5563', //Contacto Principal de la Empresa
     correo: 'infodesvioscontrolados@gmail.com', // EJEMPLO
-    direccion: 'Av. Principal, Edif. Sede, Piso 1, Maracaibo, estado Zulia, Venezuela', // EJEMPLO
+    direccion: 'Av. Arterial, Ciudad Ojeda, estado Zulia, Venezuela', // EJEMPLO
     horario: 'Lunes a viernes, 7:30 a.m. a 4:30 p.m.',
   },
   redes: {
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/company/desvios-controlados-de-pozos-c-a-/',
     instagram: '#',
   },
 };
@@ -33,10 +33,10 @@ export const cifras: Cifra[] = [
 
 export const valores: Valor[] = [
   { titulo: 'Seguridad', texto: 'Ningún trabajo es tan urgente como para no hacerlo de forma segura.' },
-  { titulo: 'Precisión', texto: 'Cada pozo llega a su objetivo geológico con la trayectoria planificada.' },
+  { titulo: 'Precisión', texto: 'Cada dato recolectado es preciso y confiable con las herramientas seguras.' },
   { titulo: 'Compromiso', texto: 'Cumplimos lo acordado con el cliente, en tiempo y en presupuesto.' },
   { titulo: 'Talento venezolano', texto: 'Formamos y desarrollamos personal técnico de nuestras regiones petroleras.' },
 ];
 
 // Clientes: solo nombres (no usar logos de terceros sin autorización).
-export const clientes: string[] = ['PDVSA', 'Empresas mixtas', 'Operadoras privadas', 'Cliente 4', 'Cliente 5']; // EJEMPLO
+export const clientes: string[] = ['PDVSA', 'Empresas mixtas', 'Simsa C.A.', 'North American Blue Energy', 'Cliente 5']; // EJEMPLO

@@ -28,3 +28,11 @@
 .exito p { margin-bottom: 1.5rem; }
 
 @media (max-width: 600px) { .fila { grid-template-columns: 1fr; } }
+
+.trampa {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

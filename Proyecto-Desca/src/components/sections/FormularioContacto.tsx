@@ -11,12 +11,14 @@ interface DatosFormulario {
   servicio: string;
   mensaje: string;
 }
-
+type RespuestaApi = {ok:true} | {error: string}
 type CampoFormulario = keyof DatosFormulario;
 type Errores = Partial<Record<CampoFormulario, string>>;
 type EstadoEnvio = 'inactivo' | 'enviando' | 'enviado' | 'error';
 
 const inicial: DatosFormulario = { nombre: '', empresa: '', correo: '', telefono: '', servicio: '', mensaje: '' };
+
+const TIEMPO_LIMITE_MS = 15000
 
 function validar(datos: DatosFormulario): Errores {
   const errores: Errores = {};
@@ -31,27 +33,61 @@ export default function FormularioContacto() {
   const [datos, setDatos] = useState<DatosFormulario>(inicial);
   const [errores, setErrores] = useState<Errores>({});
   const [estado, setEstado] = useState<EstadoEnvio>('inactivo');
+  const [mensajeError, setMensajeError] = useState('')
 
   const cambiar = (e: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setDatos({ ...datos, [e.target.name as CampoFormulario]: e.target.value });
 
   const enviar = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+
+    //Validación rápida para el usuario en el navegador 
     const encontrados = validar(datos);
     setErrores(encontrados);
     if (Object.keys(encontrados).length) return;
 
     setEstado('enviando');
-    try {
-      // TODO: conectar con el backend o servicio de correo (por ejemplo, POST /api/contacto).
-      await new Promise((r) => setTimeout(r, 900));
+    setMensajeError('');
+
+    const controlador = new AbortController();
+    const temporizador = setTimeout(() => controlador.abort(), TIEMPO_LIMITE_MS);
+
+     try {
+      // 3. Envío a la función serverless
+      const respuesta = await fetch('/api/contacto', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(datos),
+        signal: controlador.signal,
+      });
+
+      const resultado = (await respuesta.json().catch(() => null)) as RespuestaApi | null;
+
+       if (!respuesta.ok || !resultado || 'error' in resultado) {
+        throw new Error(
+          resultado && 'error' in resultado
+            ? resultado.error
+            : 'No se pudo enviar el mensaje. Intente de nuevo o llámenos.'
+        );
+      }
       setEstado('enviado');
       setDatos(inicial);
-    } catch {
+    } catch (err) {
+      const abortado = err instanceof DOMException && err.name === 'AbortError';
+      setMensajeError(
+        abortado
+          ? 'El servidor tardó demasiado en responder. Intente de nuevo.'
+          : err instanceof Error
+            ? err.message
+            : 'No se pudo enviar el mensaje. Intente de nuevo o llámenos.'
+      );
       setEstado('error');
+    } finally {
+      clearTimeout(temporizador);
     }
   };
 
+    
   if (estado === 'enviado') {
     return (
       <div className={styles.exito} role="status">
@@ -104,6 +140,7 @@ export default function FormularioContacto() {
           id="mensaje"
           name="mensaje"
           rows={5}
+          maxLength={5000}
           value={datos.mensaje}
           onChange={cambiar}
           aria-invalid={!!errores.mensaje}
@@ -112,7 +149,7 @@ export default function FormularioContacto() {
         {errores.mensaje && <span id="mensaje-error" className={styles.error}>{errores.mensaje}</span>}
       </div>
 
-      {estado === 'error' && <p className={styles.error}>No se pudo enviar el mensaje. Intente de nuevo o llámenos.</p>}
+      {estado === 'error' && <p className={styles.error} role='alert'>{mensajeError}</p>}
 
       <Boton type="submit" disabled={estado === 'enviando'}>
         {estado === 'enviando' ? 'Enviando…' : 'Enviar mensaje'}

@@ -1,7 +1,7 @@
 import Contenedor from '../ui/Contenedor';
 import TituloSeccion from '../ui/TituloSeccion';
 import Boton from '../ui/Boton';
-import logo from '../../assets/logo-desca.png';
+import imagen from '../../assets/ImagenPozoProduccion.jpg';
 import styles from './ResumenNosotros.module.css';
 
 const puntos = [
@@ -17,7 +17,7 @@ export default function ResumenNosotros() {
       <Contenedor className={styles.grilla}>
         <div className={styles.visual}>
           <div className={styles.marco}>
-            <img src={logo} alt="Logo de DESCA" />
+            <img src={imagen} alt="Logo de DESCA"/>
           </div>
           {/* ⚠ EJEMPLO: confirmar este dato antes de publicar */}
           <div className={styles.sello}>
@@ -29,7 +29,7 @@ export default function ResumenNosotros() {
         <div>
           <TituloSeccion
             antetitulo="Quiénes somos"
-            titulo="Una Empresa Venezolana que provee datos precisos y confiables para la perforación direccional de pozos"
+            titulo="Una Empresa Venezolana que provee Datos Precisos y Confiables para la Perforación Direccional de Pozos"
           />
           <p className={styles.texto}>
             DESCA nació en el occidente del país para brindar a PDVSA y a las operadoras del sector un servicio

@@ -59,20 +59,6 @@ export const servicios: Servicio[] = [
       'Corrección de interferencia magnética',
     ],
   },
-  {
-    slug: 'ingenieria-planificacion',
-    titulo: 'Ingeniería y planificación de pozos',
-    icono: 'plano',
-    resumen: 'Diseño de trayectorias, análisis de torque y arrastre e hidráulica antes de perforar.',
-    descripcion:
-      'Nuestro departamento de ingeniería elabora el programa direccional de cada pozo: diseño de trayectoria, simulación de torque y arrastre, hidráulica, selección de ensamblajes de fondo y análisis anticolisión.',
-    alcance: [
-      'Programas direccionales',
-      'Simulación de torque y arrastre',
-      'Selección de BHA',
-      'Análisis anticolisión',
-    ],
-  },
 ];
 
 export const buscarServicio = (slug: string | undefined): Servicio | undefined =>

@@ -11,7 +11,7 @@
   border-radius: var(--radio);
   box-shadow: var(--sombra);
 }
-.marco img { max-height: 100%; width: auto; }
+.marco img { max-height: 100%; max-width: 100%; }
 
 .sello {
   position: absolute;
