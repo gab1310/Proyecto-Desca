@@ -1,7 +1,6 @@
 import Contenedor from '../ui/Contenedor';
 import { useState, useEffect } from 'react';
 import Boton from '../ui/Boton';
-import MotivoTrayectoria from '../ui/MotivoTrayectoria';
 import { empresa } from '../../data/empresa';
 import styles from './Hero.module.css';
 import { imagenesHero } from '../../data/hero';
@@ -61,7 +60,6 @@ export default function Hero() {
       </div>
 
       <div className={styles.capa} aria-hidden="true" />
-      <MotivoTrayectoria className={styles.motivo} grosor={1.6} />
 
       <Contenedor className={styles.contenido}>
         <span className={styles.antetitulo}>Contratista de servicios petroleros</span>
